@@ -10,8 +10,10 @@
 * https://shtoltc.ru/#/contacti
 
 ## Задача 2.
+
 ### Картинки:
 * затемнение сделать с помощью фильтра серого https://shtoltc.ru/#/contacti (filter: brightness(0%);)
 * при наведение cursor: pointer;
+
 ### Формы:
 * Валидация, автозаполнение (см. заготовку).
