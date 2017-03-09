@@ -1,5 +1,4 @@
-Демонстрация стабльной версии:
-* http://test.shtoltc.ru/material/
+### Выполняете задание - я смотрю Вашу заинтересованность и уровень знаний. Об задании далее. 
 
 Перед началом работы:
 * изучаем https://git-scm.com/book/ru/v2/ 1.1-1.7, 2.1, 2.2, 2.5, 6.1-6.2
@@ -12,6 +11,9 @@
 Документация:
 * https://habrahabr.ru/post/247719/
 * https://material.angularjs.org/latest/demo/
+
+Демонстрация стабльной версии:
+* http://test.shtoltc.ru/material/
 
 Взаимодействие (сперва делаем, показывает что не получилось, только после этого задаём вопросы):
 * issues: https://github.com/ESSch/minicatalog/issues
