@@ -1,5 +1,3 @@
-# Проект для тажёров Front-End (html, css, js)
-
 Демонстрация стабльной версии:
 * http://test.shtoltc.ru/material/
 
